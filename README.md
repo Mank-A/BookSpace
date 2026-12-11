@@ -2,8 +2,8 @@
 
 Final project for the course **Introduction to Web Design** (Topic 6 of the project list: Digital Recommendation Library).
 
-**Live site (Vercel):** https://bookspace.vercel.app
-**Repository (GitHub):** https://github.com/USERNAME/bookspace
+- **Live site (Vercel):** https://bookspacer.vercel.app
+- **Repository (GitHub):** https://github.com/Mank-A/BookSpace
 
 ## Purpose
 
@@ -58,8 +58,8 @@ public/covers/        original cover illustrations
 Requirements: Node.js 20 or newer.
 
 ```bash
-git clone https://github.com/USERNAME/bookspace.git
-cd bookspace
+git clone https://github.com/Mank-A/BookSpace.git
+cd BookSpace
 npm install
 npm run dev
 ```

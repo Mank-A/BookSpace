@@ -1,6 +1,6 @@
 export const siteConfig = {
-  githubUrl: "https://github.com/USERNAME/bookspace",
-  vercelUrl: "https://bookspace.vercel.app",
+  githubUrl: "https://github.com/Mank-A/BookSpace",
+  vercelUrl: "https://bookspacer.vercel.app",
 };
 
 export interface FaqItem {
